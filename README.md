@@ -194,7 +194,7 @@ Physical verification ensures manufacturability:
 
 ### 6.1 D-FF Clock-to-Q Delay
 Adding buffers to stabilize setup times resolved initial latching issues. The Clock-to-Q propagation delay is measured as:
-$$\mathbf{t_{c2q} = 3.3411 \times 10^{-11}\text{ s}\quad (33.411\text{ ps})}$$
+**t_c2q = 3.3411 x 10^-11 s** (33.411 ps)
 
 ![DFF Clock to Q Delay](assets/images/dff_clock_to_q_delay.jpg)
 
@@ -227,14 +227,14 @@ By testing all transitions inside the customized truth table, we mapped the stat
 | **4 to 7** | 50.250 | 132.990 |
 
 > [!NOTE]
-> The absolute worst-case combinational transition delay occurs during the **0 to 5 transition** for rising edges ($1.94196 \times 10^{-10}\text{ s}$ / $194.196\text{ ps}$) and **2 to 3 transition** for falling edges ($1.63580 \times 10^{-10}\text{ s}$ / $163.580\text{ ps}$). The maximum overall combinational delay is **$1.92675 \times 10^{-10}\text{ s}$** ($192.675\text{ ps}$) (during state transition 2 to 6).
+> The absolute worst-case combinational transition delay occurs during the **0 to 5 transition** for rising edges (1.94196 x 10^-10 s / 194.196 ps) and **2 to 3 transition** for falling edges (1.63580 x 10^-10 s / 163.580 ps). The maximum overall combinational delay is **1.92675 x 10^-10 s** (192.675 ps) (during state transition 2 to 6).
 
 ---
 
 ### 6.3 Minimum Clock Period
 The minimum operating clock period is calculated using:
 $$T_{min} = \text{Total Combinational Delay} + \text{Clock-to-Q Delay} + \text{Setup Time}$$
-$$T_{min} = 1.92675 \times 10^{-10}\text{ s} + 3.3411 \times 10^{-11}\text{ s} = 2.26086 \times 10^{-10}\text{ s} \approx \mathbf{2.26 \times 10^{-10}\text{ s}}\quad (226\text{ ps})$$
+T_min = 1.92675 x 10^-10 s + 3.3411 x 10^-11 s = 2.26086 x 10^-10 s ≈ 2.26 x 10^-10 s (226 ps)
 
 ![Minimum Clock Period](assets/images/min_clock_period_waveform.jpg)
 
@@ -243,8 +243,8 @@ $$T_{min} = 1.92675 \times 10^{-10}\text{ s} + 3.3411 \times 10^{-11}\text{ s} =
 ### 6.4 Critical Frequency
 If the system clock frequency exceeds the critical frequency limit, setup violations occur and the output fails to follow the input. 
 
-Through parametric sweeping, we found the pulse width limit to be **$7.8 \times 10^{-11}\text{ s}$** ($78\text{ ps}$).
-- **Critical frequency limit pulse parameter:** $\mathbf{T_{pulse} = 7.8 \times 10^{-11}\text{ s}}\quad (78\text{ ps})$
+Through parametric sweeping, we found the pulse width limit to be **7.8 x 10^-11 s** (78 ps).
+- **Critical frequency limit pulse parameter:** T_pulse = 7.8 x 10^-11 s (78 ps)
 
 | Critical Frequency Graph | Output Waveform at Limit |
 | :---: | :---: |
@@ -253,11 +253,11 @@ Through parametric sweeping, we found the pulse width limit to be **$7.8 \times 
 ---
 
 ### 6.5 Average Energy Calculation
-Average energy consumption was measured over 1000 input cycles at the optimal clock period ($2.26 \times 10^{-10}\text{ s}$ / $226\text{ ps}$) by integrating the supply current waveform ($IT("/V0/MINUS")$) and VDD voltage:
+Average energy consumption was measured over 1000 input cycles at the optimal clock period (2.26 x 10^-10 s / 226 ps) by integrating the supply current waveform ($IT("/V0/MINUS")$) and VDD voltage:
 
 $$\text{Energy} = \frac{\int_{0}^{226\text{ ns}} (V_{DD} \cdot I_{DD})\,dt}{500}$$
 
-$$\mathbf{E_{avg} = 3.84427 \times 10^{-13}\text{ J}\quad (384.427\text{ fJ})}$$
+E_avg = 3.84427 x 10^-13 J (384.427 fJ)
 
 ![Energy Calculation Waveform](assets/images/energy_calculation_waveform.jpg)
 
@@ -296,21 +296,21 @@ Running this script yields the layout bounds:
 
 ![Area Calculation SKILL IDE Output](assets/images/area_calculation_skill_output.png)
 
-- **Calculated Area:** $\mathbf{1.35949 \times 10^{-8}\text{ m}^2}$ (which equals $13,594.9\text{ }\mu\text{m}^2$)
+- **Calculated Area:** **1.35949 x 10^-8 m^2** (which equals 13,594.9 um^2)
 
 ---
 
 ### 6.7 Figure of Merit (FOM)
 The Figure of Merit (FOM) balances delay, energy, and physical area:
-$$\text{FOM} = E_{avg} \cdot t_{delay} \cdot \text{Area}$$
+FOM = E_avg * t_delay * Area
 
 Using the calculated metrics:
-- $E_{avg} = 3.84427 \times 10^{-13}\text{ Joules}$ ($384.427\text{ fJ}$)
-- $t_{delay} = 2.26086 \times 10^{-10}\text{ seconds}$ ($226.086\text{ ps}$)
-- $\text{Area} = 1.35949 \times 10^{-8}\text{ m}^2$
+- E_avg = 3.84427 x 10^-13 J (384.427 fJ)
+- t_delay = 2.26086 x 10^-10 s (226.086 ps)
+- Area = 1.35949 x 10^-8 m^2
 
-$$\text{FOM} = (3.84427 \times 10^{-13}\text{ J}) \cdot (2.26086 \times 10^{-10}\text{ s}) \cdot (1.35949 \times 10^{-8}\text{ m}^2)$$
-$$\mathbf{\text{FOM} = 1.181 \times 10^{-30}\text{ J}\cdot\text{s}\cdot\text{m}^2}$$
+FOM = (3.84427 x 10^-13 J) * (2.26086 x 10^-10 s) * (1.35949 x 10^-8 m^2)
+**FOM = 1.181 x 10^-30 J.s.m^2**
 
 ---
 
@@ -320,9 +320,9 @@ This project successfully achieved the design, implementation, physical verifica
 
 ### Key Findings
 - **Physical Verification:** Completed physical cell layout, passing DRC and LVS checks in Cadence Virtuoso.
-- **Timing Benchmarks:** Measured a worst-case combinational delay of $1.92675 \times 10^{-10}\text{ s}$ ($192.675\text{ ps}$) and a D-FF clock-to-Q delay of $3.3411 \times 10^{-11}\text{ s}$ ($33.411\text{ ps}$), establishing a minimum clock period of **$2.26086 \times 10^{-10}\text{ s}$** ($226\text{ ps}$).
-- **Energy Analysis:** Measured average energy consumption of **$3.84427 \times 10^{-13}\text{ J}$** ($384.427\text{ fJ}$) over 1000 operation cycles.
-- **Silicon Area:** Calculated layout area using a custom SKILL tool to be **$1.35949 \times 10^{-8}\text{ m}^2$** ($13,594.9\text{ }\mu\text{m}^2$).
-- **Efficiency metric (FOM):** Established a holistic Figure of Merit of **$1.181 \times 10^{-30}\text{ J}\cdot\text{s}\cdot\text{m}^2$**.
+- **Timing Benchmarks:** Measured a worst-case combinational delay of 1.92675 x 10^-10 s (192.675 ps) and a D-FF clock-to-Q delay of 3.3411 x 10^-11 s (33.411 ps), establishing a minimum clock period of **2.26086 x 10^-10 s** (226 ps).
+- **Energy Analysis:** Measured average energy consumption of **3.84427 x 10^-13 J** (384.427 fJ) over 1000 operation cycles.
+- **Silicon Area:** Calculated layout area using a custom SKILL tool to be **1.35949 x 10^-8 m^2** (13,594.9 um^2).
+- **Efficiency metric (FOM):** Established a holistic Figure of Merit of **1.181 x 10^-30 J.s.m^2**.
 
 This project establishes key performance metrics for FPGA repeating block design, validating structural reliability alongside speed and power trade-offs.
