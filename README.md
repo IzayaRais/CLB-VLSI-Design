@@ -6,14 +6,7 @@
 
 ---
 
-## Student Information
-- **Name:** Md Raisul Islam Ratul
-- **Student ID:** 202216049
-- **Batch:** EECE 20
-- **Section:** Electronics (A)
-- **Submission Date:** August 11, 2025
 
----
 
 ## 1. Project Overview
 
