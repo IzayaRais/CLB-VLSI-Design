@@ -1,0 +1,4 @@
+!<alc> v1 26
+0    5    0 Inverter layout CLB_raisul
+0    4    0 2NAND layout CLB_raisul
+0    6    0 DFF layout CLB_raisul

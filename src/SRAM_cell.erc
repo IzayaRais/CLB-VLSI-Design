@@ -1,0 +1,13 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'SRAM_cell layout CLB_raisul':
+  info: Assign pin label "Load" at (0.6700, 1.3300) to layer `Metal1_p'.
+  info: Assign pin label "GND" at (3.7600, 0.5800) to layer `Metal1_p'.
+  info: Assign pin label "Din" at (0.6700, 4.0300) to layer `Metal1_p'.
+  info: Assign pin label "Load'" at (0.6600, 4.6600) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (3.2300, 6.4500) to layer `Metal1_p'.
+  info: Assign pin label "Dout" at (7.1400, 3.7300) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

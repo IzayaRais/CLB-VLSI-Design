@@ -1,0 +1,24 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'CLB layout CLB_raisul':
+  info: Assign pin label "Load" at (10.3800, 127.2800) to layer `Metal1_p'.
+  info: Assign pin label "A" at (14.5600, 128.2800) to layer `Metal1_p'.
+  info: Assign pin label "B" at (19.7500, 128.2800) to layer `Metal1_p'.
+  info: Assign pin label "D7" at (0.0600, 149.0500) to layer `Metal1_p'.
+  info: Assign pin label "D6" at (0.0600, 149.6900) to layer `Metal1_p'.
+  info: Assign pin label "D5" at (0.0600, 150.3700) to layer `Metal1_p'.
+  info: Assign pin label "D4" at (0.0600, 151.0300) to layer `Metal1_p'.
+  info: Assign pin label "C" at (25.5700, 128.2800) to layer `Metal1_p'.
+  info: Assign pin label "D0" at (0.0600, 167.1800) to layer `Metal1_p'.
+  info: Assign pin label "D1" at (0.0600, 167.6600) to layer `Metal1_p'.
+  info: Assign pin label "D2" at (0.0600, 168.1400) to layer `Metal1_p'.
+  info: Assign pin label "D3" at (0.0600, 168.8300) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (89.7100, 175.5200) to layer `Metal1_p'.
+  info: Assign pin label "CLOCK" at (131.2000, 135.4000) to layer `Metal1_p'.
+  info: Assign pin label "GND" at (139.9000, 130.5000) to layer `Metal1_p'.
+  info: Assign pin label "Mode" at (149.0700, 134.3900) to layer `Metal1_p'.
+  info: Assign pin label "Out" at (164.1100, 138.1500) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

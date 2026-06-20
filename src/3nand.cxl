@@ -1,0 +1,26 @@
+C nmos1v(MOS) nmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C pmos1v(MOS) pmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C "3nand schematic CLB_raisul" "3nand layout CLB_raisul"
+N A A
+N B B
+N C C
+N VDD VDD
+N GND GND
+N Out Out
+I PM2 avD7_3
+I PM1 avD7_2
+I PM0 avD7_1
+I NM2 avD1_3
+I NM1 avD1_2
+I NM0 avD1_1
+

@@ -1,0 +1,69 @@
+C nmos1v(MOS) nmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C pmos1v(MOS) pmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C "2NAND schematic CLB_raisul" "2NAND layout CLB_raisul"
+N A avC1
+N B avC2
+N VDD avC4
+N Out avC5
+N GND avT557_1
+I PM1 avD7_1
+I PM0 avD7_2
+I PM3 avD1_1
+I PM2 avD1_2
+
+C "2x1MUX_nand schematic CLB_raisul" "2x1MUX_nand layout CLB_raisul"
+N net20 avC8
+N net19 avC9
+N S' avC1
+N A avC2
+N S avC4
+N B avC5
+N VDD avC7
+N GND avT557_1
+N Out avC6
+I I2 |I2
+I I1 |I0
+I I0 |I1
+
+C "8x1Mux schematic CLB_raisul" "8x1Mux layout CLB_raisul"
+N net17 avC22
+N net5 avC23
+N net11 avC20
+N net24 avC21
+N net45 avC18
+N net19 avC19
+N i0 i0
+N i1 i1
+N i2 i2
+N i3 i3
+N i4 i4
+N i5 i5
+N i6 i6
+N i7 i7
+N S0 S0
+N S0' S0'
+N S1 S1
+N S1' S1'
+N S2 S2
+N S2' S2'
+N Out Out
+N VDD VDD
+N GND GND
+I I6 |I6
+I I5 |I5
+I I4 |I4
+I I3 |I3
+I I2 |I2
+I I1 |I1
+I I0 |I0
+

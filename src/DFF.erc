@@ -1,0 +1,12 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'DFF layout CLB_raisul':
+  info: Assign pin label "CLK" at (3.6700, 12.1200) to layer `Metal1_p'.
+  info: Assign pin label "D" at (2.9600, 15.1400) to layer `Metal1_p'.
+  info: Assign pin label "GND" at (11.0900, 8.2900) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (10.3600, 20.6600) to layer `Metal1_p'.
+  info: Assign pin label "Q" at (18.2200, 18.6300) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

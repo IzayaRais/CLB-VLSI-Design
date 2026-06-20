@@ -1,0 +1,15 @@
+.SUBCIRCUIT =2NAND schematic CLB_raisul
+.SUBCIRCUIT =2x1MUX_nand schematic CLB_raisul
+2NAND schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 )
+.SUBCIRCUIT =8x1Mux schematic CLB_raisul
+2x1MUX_nand schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 , \
+I3 , \
+I4 , \
+I5 , \
+I6 )

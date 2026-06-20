@@ -1,0 +1,10 @@
+.SUBCIRCUIT =Inverter layout CLB_raisul
+.SUBCIRCUIT =2NAND layout CLB_raisul
+.SUBCIRCUIT =DFF layout CLB_raisul
+Inverter layout CLB_raisul ( \
+|I4 )
+2NAND layout CLB_raisul ( \
+|I1 , \
+|I0 , \
+|I3 , \
+|I2 )

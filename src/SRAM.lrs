@@ -1,0 +1,36 @@
+@(#)$CDS: nvn version av4.1:Production:dfII6.1.4:IC6.1.4.500.10 07/01/2011 03:13 (sjlin80) $
+sub-version 4.1_USR2_HF8, integ signature 2011-07-01-0228
+run on cadence at Mon Aug  4 21:50:11 2025
+
+Schematic                       | Layout                        | Status
+-------------------------------------------------------------------------------
+SRAM_cell schematic CLB_raisul  | SRAM_cell layout CLB_raisul   | matched   
+SRAM schematic CLB_raisul       | SRAM layout CLB_raisul        | matched   
+
+Schematic and Layout Match
+
+Schematic:
+  Library:CLB_raisul
+  Cell   :SRAM
+  View   :schematic
+
+Layout:
+  Library:CLB_raisul
+  Cell   :SRAM
+  View   :layout
+
+
+
+Extraction  Information
+--------------------
+     0 cells have 0 mal-formed device problems
+     0 cells have 0 label short problems
+     0 cells have 0 label open problems
+
+Mismatch  Information
+--------------------
+     0 cells have 0 Net mismatches
+     0 cells have 0 Device mismatches
+     0 cells have 0 Pin mismatches
+     0 cells have 0 Parameter mismatches
+

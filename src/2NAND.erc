@@ -1,0 +1,12 @@
+
+***** Begin Label Report *****
+
+ Label in cell '2NAND layout CLB_raisul':
+  info: Assign pin label "B" at (0.6600, 3.8000) to layer `Metal1_p'.
+  info: Assign pin label "A" at (0.6600, 4.3200) to layer `Metal1_p'.
+  info: Assign pin label "GND" at (4.5800, 1.2400) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (2.4200, 6.0600) to layer `Metal1_p'.
+  info: Assign pin label "Out" at (5.1900, 4.7900) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

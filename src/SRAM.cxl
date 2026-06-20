@@ -1,0 +1,57 @@
+C nmos1v(MOS) nmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C pmos1v(MOS) pmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C "SRAM_cell schematic CLB_raisul" "SRAM_cell layout CLB_raisul"
+N net18 avC7
+N Din avC3
+N Load avC1
+N Load' avC4
+N GND avT557_1
+N VDD avC5
+N Dout avC6
+I PM2 avD7_1
+I PM1 avD7_3
+I PM0 avD7_2
+I NM2 avD1_1
+I NM1 avD1_3
+I NM0 avD1_2
+
+C "SRAM schematic CLB_raisul" "SRAM layout CLB_raisul"
+N GND GND
+N VDD VDD
+N D0 D0
+N D1 D1
+N D2 D2
+N D3 D3
+N D4 D4
+N D5 D5
+N D6 D6
+N D7 D7
+N Load Load
+N Load' Load'
+N Y7 Y7
+N Y6 Y6
+N Y5 Y5
+N Y4 Y4
+N Y0 Y0
+N Y1 Y1
+N Y2 Y2
+N Y3 Y3
+I I7 |I7
+I I6 |I6
+I I5 |I5
+I I4 |I4
+I I3 |I3
+I I2 |I2
+I I1 |I1
+I I0 |I0
+

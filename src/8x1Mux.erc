@@ -1,0 +1,24 @@
+
+***** Begin Label Report *****
+
+ Label in cell '8x1Mux layout CLB_raisul':
+  info: Assign pin label "i7" at (36.3400, 15.3800) to layer `Metal1_p'.
+  info: Assign pin label "i6" at (36.3400, 21.8800) to layer `Metal1_p'.
+  info: Assign pin label "i5" at (36.3400, 37.8200) to layer `Metal1_p'.
+  info: Assign pin label "S2" at (26.0300, 49.4900) to layer `Metal1_p'.
+  info: Assign pin label "S1'" at (27.2400, 48.5600) to layer `Metal1_p'.
+  info: Assign pin label "S2'" at (26.0400, 50.9600) to layer `Metal1_p'.
+  info: Assign pin label "GND" at (67.2400, 9.9600) to layer `Metal1_p'.
+  info: Assign pin label "S1" at (27.2400, 52.4500) to layer `Metal1_p'.
+  info: Assign pin label "i4" at (36.3400, 44.3200) to layer `Metal1_p'.
+  info: Assign pin label "i3" at (36.3400, 56.1800) to layer `Metal1_p'.
+  info: Assign pin label "i2" at (36.3400, 62.6800) to layer `Metal1_p'.
+  info: Assign pin label "S0" at (35.3700, 75.7400) to layer `Metal1_p'.
+  info: Assign pin label "i1" at (36.3500, 75.2200) to layer `Metal1_p'.
+  info: Assign pin label "S0'" at (33.9300, 82.2400) to layer `Metal1_p'.
+  info: Assign pin label "i0" at (36.3400, 81.7200) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (59.3400, 85.2900) to layer `Metal1_p'.
+  info: Assign pin label "Out" at (100.1300, 48.2200) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

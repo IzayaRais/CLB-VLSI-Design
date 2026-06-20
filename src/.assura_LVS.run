@@ -1,0 +1,3 @@
+#!/bin/sh -f
+/home/buet/cadence/ASSURA41/tools/assura/bin/assura /home/buet/cds_work/CLB_Raisul/CLB.rsf -cdslib /home/buet/cds_work/CLB_Raisul/cds.lib -gui
+exit $?

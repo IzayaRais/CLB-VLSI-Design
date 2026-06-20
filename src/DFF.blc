@@ -1,0 +1,7 @@
+"pmos1v(MOS)" "pmos1v(MOS)"
+"nmos1v(MOS)" "nmos1v(MOS)"
+"Inverter layout CLB_raisul" "Inverter schematic CLB_raisul" "nmos1v(MOS)" "pmos1v(MOS)"
+"2NAND layout CLB_raisul" "2NAND schematic CLB_raisul" "nmos1v(MOS)" "pmos1v(MOS)"
+"DFF layout CLB_raisul" "DFF schematic CLB_raisul"
+Devices filtered from layout
+"TIE"

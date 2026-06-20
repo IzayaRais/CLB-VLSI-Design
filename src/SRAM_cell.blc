@@ -1,0 +1,5 @@
+"pmos1v(MOS)" "pmos1v(MOS)"
+"nmos1v(MOS)" "nmos1v(MOS)"
+"SRAM_cell layout CLB_raisul" "SRAM_cell schematic CLB_raisul" "nmos1v(MOS)" "pmos1v(MOS)"
+Devices filtered from layout
+"TIE"

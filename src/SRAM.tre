@@ -1,0 +1,11 @@
+.SUBCIRCUIT =SRAM_cell schematic CLB_raisul
+.SUBCIRCUIT =SRAM schematic CLB_raisul
+SRAM_cell schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 , \
+I3 , \
+I4 , \
+I5 , \
+I6 , \
+I7 )

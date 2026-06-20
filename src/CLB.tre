@@ -1,0 +1,50 @@
+.SUBCIRCUIT =SRAM_cell schematic CLB_raisul
+.SUBCIRCUIT =SRAM schematic CLB_raisul
+SRAM_cell schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 , \
+I3 , \
+I4 , \
+I5 , \
+I6 , \
+I7 )
+.SUBCIRCUIT =2NAND schematic CLB_raisul
+.SUBCIRCUIT =2x1MUX_nand schematic CLB_raisul
+2NAND schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 )
+.SUBCIRCUIT =8x1Mux schematic CLB_raisul
+2x1MUX_nand schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 , \
+I3 , \
+I4 , \
+I5 , \
+I6 )
+.SUBCIRCUIT =Inverter schematic CLB_raisul
+.SUBCIRCUIT =DFF schematic CLB_raisul
+2NAND schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 , \
+I3 )
+Inverter schematic CLB_raisul ( \
+I4 )
+.SUBCIRCUIT =CLB schematic CLB_raisul
+SRAM schematic CLB_raisul ( \
+I0 )
+2x1MUX_nand schematic CLB_raisul ( \
+I3 )
+8x1Mux schematic CLB_raisul ( \
+I1 )
+Inverter schematic CLB_raisul ( \
+I4 , \
+I5 , \
+I6 , \
+I7 , \
+I8 )
+DFF schematic CLB_raisul ( \
+I2 )

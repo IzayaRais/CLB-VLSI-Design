@@ -1,0 +1,8 @@
+vuiLVSdebugRunInfo = list( nil
+   'layoutLibrary "CLB_raisul"
+   'layoutCell "2x1MUX_nand"
+   'layoutView "layout"
+   'schematicLibrary "CLB_raisul"
+   'schematicCell "2x1MUX_nand"
+   'schematicView "schematic"
+)

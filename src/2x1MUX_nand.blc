@@ -1,0 +1,6 @@
+"pmos1v(MOS)" "pmos1v(MOS)"
+"nmos1v(MOS)" "nmos1v(MOS)"
+"2NAND layout CLB_raisul" "2NAND schematic CLB_raisul" "nmos1v(MOS)" "pmos1v(MOS)"
+"2x1MUX_nand layout CLB_raisul" "2x1MUX_nand schematic CLB_raisul"
+Devices filtered from layout
+"TIE"

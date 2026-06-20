@@ -1,0 +1,6 @@
+gpdk090 nmos1v layout 237
+gpdk090 nmos1v layout 237
+gpdk090 pmos1v layout 237
+CLB_raisul 2NAND layout 2435
+CLB_raisul 2x1MUX_nand layout 1209
+CLB_raisul 8x1Mux layout 9108

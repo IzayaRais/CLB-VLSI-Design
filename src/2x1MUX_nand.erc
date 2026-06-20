@@ -1,0 +1,14 @@
+
+***** Begin Label Report *****
+
+ Label in cell '2x1MUX_nand layout CLB_raisul':
+  info: Assign pin label "B" at (2.0500, 6.8800) to layer `Metal1_p'.
+  info: Assign pin label "S" at (2.0500, 7.4000) to layer `Metal1_p'.
+  info: Assign pin label "GND" at (7.5100, 3.5400) to layer `Metal1_p'.
+  info: Assign pin label "A" at (2.0500, 13.3800) to layer `Metal1_p'.
+  info: Assign pin label "S'" at (2.0500, 13.9000) to layer `Metal1_p'.
+  info: Assign pin label "Out" at (16.0200, 11.1600) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (10.4900, 16.9500) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

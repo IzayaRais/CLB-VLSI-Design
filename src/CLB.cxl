@@ -1,0 +1,161 @@
+C nmos1v(MOS) nmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C pmos1v(MOS) pmos1v(MOS)
+N D D
+N G G
+N S S
+N B B
+
+C "Inverter schematic CLB_raisul" "Inverter layout CLB_raisul"
+N In avC2
+N VDD avC4
+N GND avT557_1
+N Out avC3
+I PM0 avD7_1
+I PM1 avD1_1
+
+C "2NAND schematic CLB_raisul" "2NAND layout CLB_raisul"
+N A avC1
+N B avC2
+N VDD avC4
+N Out avC5
+N GND avT557_1
+I PM1 avD7_1
+I PM0 avD7_2
+I PM3 avD1_1
+I PM2 avD1_2
+
+C "2x1MUX_nand schematic CLB_raisul" "2x1MUX_nand layout CLB_raisul"
+N net20 avC8
+N net19 avC9
+N S' avC1
+N A avC2
+N S avC4
+N B avC5
+N VDD avC7
+N GND avT557_1
+N Out avC6
+I I2 |I2
+I I1 |I0
+I I0 |I1
+
+C "DFF schematic CLB_raisul" "DFF layout CLB_raisul"
+N net17 avC7
+N net24 avC6
+N net014 avC9
+N net23 avC8
+N D avC2
+N CLK avC1
+N VDD avC4
+N GND avT557_1
+N Q avC5
+I I3 |I3
+I I2 |I2
+I I1 |I1
+I I0 |I0
+I I4 |I4
+
+C "SRAM_cell schematic CLB_raisul" "SRAM_cell layout CLB_raisul"
+N net18 avC7
+N Din avC3
+N Load avC1
+N Load' avC4
+N GND avT557_1
+N VDD avC5
+N Dout avC6
+I PM2 avD7_1
+I PM1 avD7_3
+I PM0 avD7_2
+I NM2 avD1_1
+I NM1 avD1_3
+I NM0 avD1_2
+
+C "SRAM schematic CLB_raisul" "SRAM layout CLB_raisul"
+N GND avT557_1
+N VDD avC12
+N D0 avC11
+N D1 avC10
+N D2 avC9
+N D3 avC8
+N D4 avC5
+N D5 avC4
+N D6 avC3
+N D7 avC2
+N Load avC7
+N Load' avC6
+N Y7 avC13
+N Y6 avC14
+N Y5 avC15
+N Y4 avC16
+N Y0 avC17
+N Y1 avC18
+N Y2 avC19
+N Y3 avC20
+I I7 |I7
+I I6 |I6
+I I5 |I5
+I I4 |I4
+I I3 |I0
+I I2 |I1
+I I1 |I2
+I I0 |I3
+
+C "CLB schematic CLB_raisul" "CLB layout CLB_raisul"
+N net43 avC25
+N net50 avC24
+N net29 avC23
+N net58 avC22
+N net20 avC21
+N net35 avC31
+N net41 avC32
+N net6 avC30
+N net5 avC29
+N net4 avC20
+N net3 avC26
+N net2 avC19
+N net1 avC18
+N net9 avC28
+N net25 avC27
+N D0 D0
+N D1 D1
+N D2 D2
+N D3 D3
+N D4 D4
+N D5 D5
+N D6 D6
+N D7 D7
+N Load Load
+N Out Out
+N CLOCK CLOCK
+N GND GND
+N Mode Mode
+N A A
+N B B
+N C C
+N VDD VDD
+N I1/net17 |I1/avC22
+N I1/net5 |I1/avC23
+N I1/net11 |I1/avC20
+N I1/net24 |I1/avC21
+N I1/net45 |I1/avC18
+N I1/net19 |I1/avC19
+I I0 |I0
+I I3 |I3
+I I1/I6 |I1/|I6
+I I1/I5 |I1/|I5
+I I1/I4 |I1/|I4
+I I1/I3 |I1/|I3
+I I1/I2 |I1/|I2
+I I1/I1 |I1/|I1
+I I1/I0 |I1/|I0
+I I8 |I8
+I I7 |I7
+I I6 |I6
+I I5 |I5
+I I4 |I4
+I I2 |I2
+

@@ -1,0 +1,50 @@
+.SUBCIRCUIT =2NAND layout CLB_raisul
+.SUBCIRCUIT =SRAM_cell layout CLB_raisul
+.SUBCIRCUIT =Inverter layout CLB_raisul
+.SUBCIRCUIT =2x1MUX_nand layout CLB_raisul
+2NAND layout CLB_raisul ( \
+|I0 , \
+|I2 , \
+|I1 )
+.SUBCIRCUIT =SRAM layout CLB_raisul
+SRAM_cell layout CLB_raisul ( \
+|I3 , \
+|I2 , \
+|I1 , \
+|I0 , \
+|I7 , \
+|I6 , \
+|I5 , \
+|I4 )
+.SUBCIRCUIT =DFF layout CLB_raisul
+2NAND layout CLB_raisul ( \
+|I1 , \
+|I0 , \
+|I3 , \
+|I2 )
+Inverter layout CLB_raisul ( \
+|I4 )
+.SUBCIRCUIT =8x1Mux layout CLB_raisul
+2x1MUX_nand layout CLB_raisul ( \
+|I0 , \
+|I4 , \
+|I1 , \
+|I6 , \
+|I2 , \
+|I5 , \
+|I3 )
+.SUBCIRCUIT =CLB layout CLB_raisul
+Inverter layout CLB_raisul ( \
+|I8 , \
+|I7 , \
+|I6 , \
+|I5 , \
+|I4 )
+2x1MUX_nand layout CLB_raisul ( \
+|I3 )
+SRAM layout CLB_raisul ( \
+|I0 )
+DFF layout CLB_raisul ( \
+|I2 )
+8x1Mux layout CLB_raisul ( \
+|I1 )

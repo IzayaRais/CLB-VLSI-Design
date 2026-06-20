@@ -1,0 +1,27 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'SRAM layout CLB_raisul':
+  info: Assign pin label "GND" at (13.0500, 6.3800) to layer `Metal1_p'.
+  info: Assign pin label "D7" at (7.7300, 14.2300) to layer `Metal1_p'.
+  info: Assign pin label "D6" at (7.7400, 14.8700) to layer `Metal1_p'.
+  info: Assign pin label "D5" at (7.7500, 15.5500) to layer `Metal1_p'.
+  info: Assign pin label "D4" at (7.7500, 16.2100) to layer `Metal1_p'.
+  info: Assign pin label "Load'" at (8.6900, 16.8400) to layer `Metal1_p'.
+  info: Assign pin label "Load" at (8.6900, 29.6600) to layer `Metal1_p'.
+  info: Assign pin label "D0" at (7.6600, 32.3600) to layer `Metal1_p'.
+  info: Assign pin label "D1" at (7.6700, 32.8400) to layer `Metal1_p'.
+  info: Assign pin label "D2" at (7.6700, 33.3200) to layer `Metal1_p'.
+  info: Assign pin label "D3" at (7.6700, 34.0100) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (16.2200, 41.7600) to layer `Metal1_p'.
+  info: Assign pin label "Y7" at (56.8100, 15.9100) to layer `Metal1_p'.
+  info: Assign pin label "Y6" at (56.1000, 19.3700) to layer `Metal1_p'.
+  info: Assign pin label "Y5" at (56.3700, 20.7100) to layer `Metal1_p'.
+  info: Assign pin label "Y4" at (56.4600, 22.2500) to layer `Metal1_p'.
+  info: Assign pin label "Y3" at (56.5000, 32.0600) to layer `Metal1_p'.
+  info: Assign pin label "Y2" at (56.3900, 34.2400) to layer `Metal1_p'.
+  info: Assign pin label "Y1" at (56.4300, 35.3400) to layer `Metal1_p'.
+  info: Assign pin label "Y0" at (56.4300, 36.9700) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

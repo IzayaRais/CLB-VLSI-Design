@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("CLB_raisul" "testSRAM_cell" "schematic" "spectre")
+descriptionText = "None"

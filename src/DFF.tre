@@ -1,0 +1,10 @@
+.SUBCIRCUIT =2NAND schematic CLB_raisul
+.SUBCIRCUIT =Inverter schematic CLB_raisul
+.SUBCIRCUIT =DFF schematic CLB_raisul
+2NAND schematic CLB_raisul ( \
+I0 , \
+I1 , \
+I2 , \
+I3 )
+Inverter schematic CLB_raisul ( \
+I4 )

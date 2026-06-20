@@ -1,0 +1,7 @@
+Schematic                       | Layout                       | Status
+-------------------------------------------------------------------------------
+Inverter schematic CLB_raisul   | Inverter layout CLB_raisul   | matched    
+2NAND schematic CLB_raisul      | 2NAND layout CLB_raisul      | matched    
+DFF schematic CLB_raisul        | DFF layout CLB_raisul        | matched    
+
+Schematic and Layout Match

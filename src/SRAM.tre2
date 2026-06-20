@@ -1,0 +1,11 @@
+.SUBCIRCUIT =SRAM_cell layout CLB_raisul
+.SUBCIRCUIT =SRAM layout CLB_raisul
+SRAM_cell layout CLB_raisul ( \
+|I3 , \
+|I2 , \
+|I1 , \
+|I0 , \
+|I7 , \
+|I6 , \
+|I5 , \
+|I4 )

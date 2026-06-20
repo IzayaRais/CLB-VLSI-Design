@@ -1,0 +1,6 @@
+; Assura generated file -- DO NOT EDIT --
+; Do NOT rely on the content of this file, it may change.
+;
+2 filter reduce swap match
+6 2 ( ( "2x1MUX_nand" "2x1MUX_nand" "Cell" 7 7 0 0) ( "2x1MUX_nand:Swap0" "2x1MUX_nand:Swap0" "SwapBlk" 0 0 7 7) ( "2x1MUX_nand:Swap1" "2x1MUX_nand:Swap1" "SwapBlk" 0 0 14 14))
+6 3 ( ( "2x1MUX_nand" "2x1MUX_nand" "Cell" 0 0 0 0) ( "2x1MUX_nand:Swap0" "2x1MUX_nand:Swap0" "SwapBlk" 7 7 0 0) ( "2x1MUX_nand:Swap1" "2x1MUX_nand:Swap1" "SwapBlk" 14 14 0 0))

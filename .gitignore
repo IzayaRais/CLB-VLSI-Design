@@ -1,0 +1,21 @@
+# Cadence/Virtuoso Files
+*.cdslck
+*.cdslck.*
+libManager.log
+cdsLibEditor.log
+strmOut.log
+*.log
+
+# User Specific Configuration
+.cadence/
+.drc.Last.state
+.lvs.Last.state
+.assuraLastRun
+.assuraUI.prf
+.assura_vlw.state
+
+# OS & Editor temp files
+Thumbs.db
+.DS_Store
+*.tmp
+*~

@@ -1,0 +1,15 @@
+.SUBCIRCUIT =2NAND layout CLB_raisul
+.SUBCIRCUIT =2x1MUX_nand layout CLB_raisul
+2NAND layout CLB_raisul ( \
+|I0 , \
+|I2 , \
+|I1 )
+.SUBCIRCUIT =8x1Mux layout CLB_raisul
+2x1MUX_nand layout CLB_raisul ( \
+|I0 , \
+|I4 , \
+|I1 , \
+|I6 , \
+|I2 , \
+|I5 , \
+|I3 )

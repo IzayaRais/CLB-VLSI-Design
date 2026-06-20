@@ -1,0 +1,9 @@
+!<alc> v1 29
+0    4    0 2NAND layout CLB_raisul
+0    8    0 SRAM_cell layout CLB_raisul
+0    7    0 Inverter layout CLB_raisul
+0    6    0 2x1MUX_nand layout CLB_raisul
+0   11    0 SRAM layout CLB_raisul
+0   10    0 DFF layout CLB_raisul
+0    9    0 8x1Mux layout CLB_raisul
+0   12    0 CLB layout CLB_raisul
