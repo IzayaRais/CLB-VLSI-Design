@@ -201,7 +201,7 @@ Physical verification ensures manufacturability:
 
 ### 6.1 D-FF Clock-to-Q Delay
 Adding buffers to stabilize setup times resolved initial latching issues. The Clock-to-Q propagation delay is measured as:
-$$\mathbf{t_{c2q} = 33.411\text{ ps}}$$
+$$\mathbf{t_{c2q} = 3.3411 \times 10^{-11}\text{ s}\quad (33.411\text{ ps})}$$
 
 ![DFF Clock to Q Delay](assets/images/dff_clock_to_q_delay.jpg)
 
@@ -264,7 +264,7 @@ Average energy consumption was measured over 1000 input cycles at the optimal cl
 
 $$\text{Energy} = \frac{\int_{0}^{226\text{ ns}} (V_{DD} \cdot I_{DD})\,dt}{500}$$
 
-$$\mathbf{E_{avg} = 384.427\text{ fJ}}$$
+$$\mathbf{E_{avg} = 3.84427 \times 10^{-13}\text{ J}\quad (384.427\text{ fJ})}$$
 
 ![Energy Calculation Waveform](assets/images/energy_calculation_waveform.jpg)
 
@@ -312,11 +312,11 @@ The Figure of Merit (FOM) balances delay, energy, and physical area:
 $$\text{FOM} = E_{avg} \cdot t_{delay} \cdot \text{Area}$$
 
 Using the calculated metrics:
-- $E_{avg} = 384.427 \times 10^{-15}\text{ Joules}$
-- $t_{delay} = 226.086 \times 10^{-12}\text{ seconds}$
+- $E_{avg} = 3.84427 \times 10^{-13}\text{ Joules}$ ($384.427\text{ fJ}$)
+- $t_{delay} = 2.26086 \times 10^{-10}\text{ seconds}$ ($226.086\text{ ps}$)
 - $\text{Area} = 1.35949 \times 10^{-8}\text{ m}^2$
 
-$$\text{FOM} = (384.427 \times 10^{-15}\text{ J}) \cdot (226.086 \times 10^{-12}\text{ s}) \cdot (1.35949 \times 10^{-8}\text{ m}^2)$$
+$$\text{FOM} = (3.84427 \times 10^{-13}\text{ J}) \cdot (2.26086 \times 10^{-10}\text{ s}) \cdot (1.35949 \times 10^{-8}\text{ m}^2)$$
 $$\mathbf{\text{FOM} = 1.181 \times 10^{-30}\text{ J}\cdot\text{s}\cdot\text{m}^2}$$
 
 ---
@@ -327,8 +327,8 @@ This project successfully achieved the design, implementation, physical verifica
 
 ### Key Findings
 - **Physical Verification:** Completed physical cell layout, passing DRC and LVS checks in Cadence Virtuoso.
-- **Timing Benchmarks:** Measured a worst-case combinational delay of $192.675\text{ ps}$ and a D-FF clock-to-Q delay of $33.411\text{ ps}$, establishing a minimum clock period of **$226\text{ ps}$**.
-- **Energy Analysis:** Measured average energy consumption of **$384.427\text{ fJ}$** over 1000 operation cycles.
+- **Timing Benchmarks:** Measured a worst-case combinational delay of $1.92675 \times 10^{-10}\text{ s}$ ($192.675\text{ ps}$) and a D-FF clock-to-Q delay of $3.3411 \times 10^{-11}\text{ s}$ ($33.411\text{ ps}$), establishing a minimum clock period of **$2.26086 \times 10^{-10}\text{ s}$** ($226\text{ ps}$).
+- **Energy Analysis:** Measured average energy consumption of **$3.84427 \times 10^{-13}\text{ J}$** ($384.427\text{ fJ}$) over 1000 operation cycles.
 - **Silicon Area:** Calculated layout area using a custom SKILL tool to be **$1.35949 \times 10^{-8}\text{ m}^2$** ($13,594.9\text{ }\mu\text{m}^2$).
 - **Efficiency metric (FOM):** Established a holistic Figure of Merit of **$1.181 \times 10^{-30}\text{ J}\cdot\text{s}\cdot\text{m}^2$**.
 
