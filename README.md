@@ -227,14 +227,14 @@ By testing all transitions inside the customized truth table, we mapped the stat
 | **4 to 7** | 50.250 | 132.990 |
 
 > [!NOTE]
-> The absolute worst-case combinational transition delay occurs during the **0 to 5 transition** for rising edges ($194.196\text{ ps}$) and **2 to 3 transition** for falling edges ($163.580\text{ ps}$). The maximum overall combinational delay is **$192.675\text{ ps}$** (during state transition 2 to 6).
+> The absolute worst-case combinational transition delay occurs during the **0 to 5 transition** for rising edges ($1.94196 \times 10^{-10}\text{ s}$ / $194.196\text{ ps}$) and **2 to 3 transition** for falling edges ($1.63580 \times 10^{-10}\text{ s}$ / $163.580\text{ ps}$). The maximum overall combinational delay is **$1.92675 \times 10^{-10}\text{ s}$** ($192.675\text{ ps}$) (during state transition 2 to 6).
 
 ---
 
 ### 6.3 Minimum Clock Period
 The minimum operating clock period is calculated using:
 $$T_{min} = \text{Total Combinational Delay} + \text{Clock-to-Q Delay} + \text{Setup Time}$$
-$$T_{min} = 192.675\text{ ps} + 33.411\text{ ps} = 226.086\text{ ps} \approx \mathbf{226\text{ ps}}$$
+$$T_{min} = 1.92675 \times 10^{-10}\text{ s} + 3.3411 \times 10^{-11}\text{ s} = 2.26086 \times 10^{-10}\text{ s} \approx \mathbf{2.26 \times 10^{-10}\text{ s}}\quad (226\text{ ps})$$
 
 ![Minimum Clock Period](assets/images/min_clock_period_waveform.jpg)
 
@@ -243,8 +243,8 @@ $$T_{min} = 192.675\text{ ps} + 33.411\text{ ps} = 226.086\text{ ps} \approx \ma
 ### 6.4 Critical Frequency
 If the system clock frequency exceeds the critical frequency limit, setup violations occur and the output fails to follow the input. 
 
-Through parametric sweeping, we found the pulse width limit to be **$78\text{ ps}$**.
-- **Critical frequency limit pulse parameter:** $\mathbf{T_{pulse} = 78\text{ ps}}$
+Through parametric sweeping, we found the pulse width limit to be **$7.8 \times 10^{-11}\text{ s}$** ($78\text{ ps}$).
+- **Critical frequency limit pulse parameter:** $\mathbf{T_{pulse} = 7.8 \times 10^{-11}\text{ s}}\quad (78\text{ ps})$
 
 | Critical Frequency Graph | Output Waveform at Limit |
 | :---: | :---: |
@@ -253,7 +253,7 @@ Through parametric sweeping, we found the pulse width limit to be **$78\text{ ps
 ---
 
 ### 6.5 Average Energy Calculation
-Average energy consumption was measured over 1000 input cycles at the optimal clock period ($226\text{ ps}$) by integrating the supply current waveform ($IT("/V0/MINUS")$) and VDD voltage:
+Average energy consumption was measured over 1000 input cycles at the optimal clock period ($2.26 \times 10^{-10}\text{ s}$ / $226\text{ ps}$) by integrating the supply current waveform ($IT("/V0/MINUS")$) and VDD voltage:
 
 $$\text{Energy} = \frac{\int_{0}^{226\text{ ns}} (V_{DD} \cdot I_{DD})\,dt}{500}$$
 
